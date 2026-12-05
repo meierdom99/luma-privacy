@@ -1,3 +1,4 @@
 # Luma – Datenschutz / Privacy
 
-Datenschutzerklärung für das iOS-Spiel Luma: https://meierdom99.github.io/luma-privacy/
+- Datenschutzerklärung / Privacy Policy URL: https://meierdom99.github.io/luma-privacy/
+- Support-URL: https://meierdom99.github.io/luma-privacy/support.html
